@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>good time tacos | 北17東1丁目の美味しいタコス屋さん</title>
+  <meta name="description" content="北17東1丁目、北18条駅徒歩5分の美味しいタコス屋さん good time tacos。北大割実施中。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&amp;family=Noto+Sans+JP:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    /* ===== Brand Base ===== */
+    :root {
+      --orange: #d85b22;
+      --orange-dark: #9f3518;
+      --yellow: #ffd36f;
+      --cream: #fff4df;
+      --ink: #101010;
+      --white: #ffffff;
+      --muted: rgba(16, 16, 16, 0.66);
+      --shadow: 7px 7px 0 var(--ink);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding-bottom: 86px;
+      color: var(--ink);
+      font-family: "Inter", "Noto Sans JP", system-ui, sans-serif;
+      line-height: 1.65;
+      background:
+        radial-gradient(circle at 14px 14px, rgba(16, 16, 16, 0.045) 1.5px, transparent 2px) 0 0 / 28px 28px,
+        var(--cream);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 36px, 1120px);
+      margin-inline: auto;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 13px 20px;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 900;
+      line-height: 1.15;
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .button.sub {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .section {
+      padding: 74px 0;
+      border-top: 4px solid var(--ink);
+    }
+
+    .section-title {
+      margin: 0 0 26px;
+      font-size: clamp(2.6rem, 12vw, 7rem);
+      line-height: 0.84;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      margin: 0 0 10px;
+      color: var(--orange-dark);
+      font-weight: 900;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      color: var(--white);
+      background: rgba(16, 16, 16, 0.94);
+      border-bottom: 4px solid var(--orange);
+      backdrop-filter: blur(10px);
+    }
+
+    .top-banner {
+      overflow: hidden;
+      color: var(--ink);
+      background: var(--yellow);
+      border-bottom: 3px solid var(--ink);
+      font-size: 0.82rem;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .top-banner span {
+      display: inline-block;
+      padding: 6px 0;
+      animation: ticker 18s linear infinite;
+    }
+
+    @keyframes ticker {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 66px;
+      gap: 12px;
+    }
+
+    .logo {
+      display: grid;
+      line-height: 1;
+      font-weight: 900;
+      font-size: 1.05rem;
+    }
+
+    .logo span {
+      color: var(--yellow);
+      font-size: 0.75rem;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mini-nav {
+      display: none;
+      align-items: center;
+      gap: 12px;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.88rem;
+      font-weight: 900;
+    }
+
+    .header-actions .button {
+      min-height: 42px;
+      padding: 8px 12px;
+      border-color: var(--white);
+      box-shadow: none;
+      font-size: 0.82rem;
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      overflow: hidden;
+      background:
+        linear-gradient(158deg, var(--orange) 0 48%, var(--cream) 48% 100%);
+      border-bottom: 4px solid var(--ink);
+    }
+
+    .hero-inner {
+      display: grid;
+      gap: 24px;
+      padding: 34px 0 60px;
+    }
+
+    .hero-copy {
+      display: grid;
+      gap: 18px;
+      align-content: center;
+    }
+
+    .shop-label {
+      width: fit-content;
+      padding: 8px 13px;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      background: var(--yellow);
+      font-size: 0.9rem;
+      font-weight: 900;
+      box-shadow: 4px 4px 0 var(--ink);
+      transform: rotate(-2deg);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 780px;
+      font-size: clamp(3.4rem, 17vw, 9.4rem);
+      line-height: 0.78;
+      font-weight: 900;
+      letter-spacing: 0;
+      text-transform: lowercase;
+    }
+
+    .keyphrase {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .keyphrase li {
+      width: fit-content;
+      padding: 10px 14px;
+      border: 3px solid var(--ink);
+      background: var(--white);
+      font-size: clamp(1.1rem, 5vw, 1.7rem);
+      line-height: 1.15;
+      font-weight: 900;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .keyphrase li:nth-child(2) {
+      margin-left: 18px;
+      background: var(--yellow);
+      transform: rotate(1.5deg);
+    }
+
+    .hero-actions {
+      display: grid;
+      gap: 12px;
+      max-width: 430px;
+    }
+
+    .hero-photo {
+      position: relative;
+    }
+
+    .hero-photo img {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 4px solid var(--ink);
+      border-radius: 28px 28px 6px 28px;
+      box-shadow: var(--shadow);
+      transform: rotate(1.5deg);
+    }
+
+    .discount-badge {
+      position: absolute;
+      right: -12px;
+      bottom: 18px;
+      width: min(240px, 58vw);
+      padding: 18px;
+      border: 5px solid var(--ink);
+      border-radius: 28px 28px 28px 5px;
+      background: var(--yellow);
+      font-weight: 900;
+      line-height: 1.15;
+      box-shadow: 8px 8px 0 var(--ink);
+      transform: rotate(-6deg);
+    }
+
+    .discount-badge strong {
+      display: block;
+      color: var(--orange-dark);
+      font-size: clamp(2rem, 10vw, 3.4rem);
+      line-height: 0.9;
+    }
+
+    .discount-badge span {
+      display: block;
+      margin-top: 8px;
+      font-size: clamp(1rem, 4vw, 1.35rem);
+    }
+
+    .info-card.discount {
+      color: var(--ink);
+      border-color: var(--yellow);
+      background: var(--yellow);
+      box-shadow: 5px 5px 0 var(--orange);
+      transform: rotate(1deg);
+    }
+
+    /* ===== Info Strip ===== */
+    .info-strip {
+      background: var(--ink);
+      color: var(--white);
+      border-top: 0;
+      padding: 22px 0;
+    }
+
+    .info-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .info-card {
+      display: block;
+      padding: 18px;
+      border: 3px solid var(--white);
+      border-radius: 22px 22px 5px 22px;
+      font-weight: 900;
+      box-shadow: 5px 5px 0 var(--orange);
+      transform: rotate(0.8deg);
+    }
+
+    .info-card.style {
+      color: var(--ink);
+      background: var(--yellow);
+      border-color: var(--white);
+      transform: rotate(-1deg);
+    }
+
+    .info-card.place {
+      border-color: var(--yellow);
+      background: rgba(216, 91, 34, 0.2);
+      box-shadow: 5px 5px 0 var(--orange);
+      transform: rotate(-1deg);
+    }
+
+    .info-card.instagram {
+      color: var(--ink);
+      background: var(--white);
+      border-color: var(--orange);
+      transform: rotate(1.3deg);
+    }
+
+    .info-card span {
+      display: block;
+      color: var(--yellow);
+      font-size: 0.82rem;
+    }
+
+    .info-card.style span,
+    .info-card.instagram span {
+      color: var(--orange-dark);
+    }
+
+    .info-card strong {
+      display: block;
+      font-size: clamp(1.7rem, 8vw, 3rem);
+      line-height: 1;
+    }
+
+    .info-card.style strong,
+    .info-card.instagram strong {
+      display: block;
+      margin-top: 4px;
+      font-size: clamp(1.8rem, 8vw, 3.1rem);
+      line-height: 0.95;
+    }
+
+    .link-text {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--yellow);
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 4px;
+    }
+
+    /* ===== Menu ===== */
+    .menu {
+      background: var(--cream);
+    }
+
+    .menu-grid {
+      display: grid;
+      gap: 26px;
+    }
+
+    .menu-item {
+      overflow: hidden;
+      border: 4px solid var(--ink);
+      border-radius: 24px 24px 7px 24px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .menu-item:nth-child(even) {
+      transform: rotate(1deg);
+    }
+
+    .menu-item:nth-child(odd) {
+      transform: rotate(-0.8deg);
+    }
+
+    .menu-item img {
+      aspect-ratio: 4 / 3;
+      min-height: 230px;
+      object-fit: cover;
+      border-bottom: 4px solid var(--ink);
+    }
+
+    .menu-body {
+      display: grid;
+      gap: 10px;
+      padding: 18px;
+    }
+
+    .menu-body h3 {
+      margin: 0;
+      font-size: clamp(1.35rem, 6vw, 2.1rem);
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .menu-body p {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .price {
+      width: fit-content;
+      padding: 6px 12px;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      background: var(--yellow);
+      font-size: clamp(1.7rem, 8vw, 2.7rem);
+      line-height: 1;
+      font-weight: 900;
+      box-shadow: 4px 4px 0 var(--ink);
+      transform: rotate(-2deg);
+    }
+
+    /* ===== Commitment ===== */
+    .commitment {
+      background: var(--white);
+    }
+
+    .commit-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .commit-item {
+      overflow: hidden;
+      border: 3px solid var(--ink);
+      border-radius: 20px 20px 5px 20px;
+      background: var(--cream);
+      box-shadow: 5px 5px 0 var(--ink);
+      font-weight: 900;
+    }
+
+    .commit-item:nth-child(even) {
+      transform: rotate(1deg);
+    }
+
+    .commit-item img {
+      aspect-ratio: 4 / 3;
+      min-height: 150px;
+      object-fit: cover;
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .commit-copy {
+      padding: 16px;
+      line-height: 1.45;
+    }
+
+    .commit-item span {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--orange-dark);
+      font-size: 1.4rem;
+      line-height: 1.1;
+    }
+
+    /* ===== Final CTA ===== */
+    .final-cta {
+      color: var(--white);
+      background:
+        radial-gradient(circle at 18px 18px, rgba(255, 255, 255, 0.12) 2px, transparent 3px) 0 0 / 34px 34px,
+        var(--ink);
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      margin: 0;
+      font-size: clamp(2.4rem, 12vw, 6.5rem);
+      line-height: 0.9;
+      font-weight: 900;
+    }
+
+    .final-cta p {
+      margin: 16px auto 0;
+      max-width: 620px;
+      color: rgba(255, 255, 255, 0.82);
+      font-weight: 800;
+    }
+
+    .final-cta .button {
+      margin-top: 24px;
+    }
+
+    .sticky-cta {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      left: 18px;
+      z-index: 20;
+      transform: rotate(-1deg);
+    }
+
+    .sticky-cta .button {
+      width: 100%;
+    }
+
+    .footer {
+      padding: 30px 0;
+      background: var(--white);
+      color: var(--muted);
+      text-align: center;
+      font-weight: 800;
+    }
+
+    @media (min-width: 760px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .hero-inner {
+        grid-template-columns: 0.95fr 1.05fr;
+        align-items: center;
+        padding: 70px 0 90px;
+      }
+
+      .mini-nav {
+        display: flex;
+      }
+
+      .hero-actions {
+        grid-template-columns: 1fr 1fr;
+        max-width: 560px;
+      }
+
+      .info-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
+      }
+
+      .menu-item:nth-child(2),
+      .menu-item:nth-child(5),
+      .menu-item:nth-child(8) {
+        margin-top: 42px;
+      }
+
+      .commit-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .sticky-cta {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="top-banner" aria-label="営業案内">
+      <span>北大割 実施中！ 学生証提示で全品100円off　/　北18条駅 徒歩5分　/　営業予定と限定メニューはInstagramで配信！　/　北大割 実施中！ 学生証提示で全品100円off　/　北18条駅 徒歩5分　/　営業予定と限定メニューはInstagramで配信！　/　</span>
+    </div>
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="good time tacos トップへ">
+        good time tacos
+        <span>美味しいタコス屋さん</span>
+      </a>
+      <nav class="mini-nav" aria-label="ページ内メニュー">
+        <a href="#menu">MENU</a>
+        <a href="#commitment">こだわり</a>
+        <a href="https://maps.app.goo.gl/crzBUeg4DTF5qHeb7" target="_blank" rel="noopener">MAP</a>
+      </nav>
+      <div class="header-actions">
+        <!-- 公式アカウントが決まったらhrefを差し替えてください。 -->
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="shop-label">北18条駅 徒歩5分 / 北17東1丁目</div>
+          <h1>good time tacos</h1>
+          <ul class="keyphrase">
+            <li>週末の疲れを吹き飛ばせ！</li>
+            <li>タコスでいこう夢の国</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button" href="https://maps.app.goo.gl/crzBUeg4DTF5qHeb7" target="_blank" rel="noopener">Google Map</a>
+            <a class="button sub" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <!-- 参考: FOODIEのタコス記事のような手元感・具材感を意識した写真配置 -->
+          <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="具材たっぷりのタコス">
+          <div class="discount-badge">
+            <strong>北大割</strong>
+            <span>学生証提示で<br>全品100円off</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section info-strip" aria-label="店舗情報">
+      <div class="container info-grid">
+        <div class="info-card style">
+          <span>STYLE</span>
+          <strong>テイクアウト<br>&amp; イートイン</strong>
+        </div>
+        <a class="info-card place" href="https://maps.app.goo.gl/crzBUeg4DTF5qHeb7" target="_blank" rel="noopener">
+          <span>PLACE / Google Map</span>
+          <strong>北17東1丁目</strong>
+          北18条駅 徒歩5分
+          <span class="link-text">Google Mapで場所を見る</span>
+        </a>
+        <a class="info-card instagram" href="https://www.instagram.com/" target="_blank" rel="noopener">
+          <span>Instagram</span>
+          <strong>営業予定<br>限定メニュー</strong>
+          配信中！
+          <span class="link-text">Instagramを見る</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <p class="lead">写真・値段・一言。それだけ見て選んでください。</p>
+        <h2 class="section-title">MENU</h2>
+        <div class="menu-grid">
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="特製タコス">
+            <div class="menu-body">
+              <h3>特製タコス</h3>
+              <div class="price">400円</div>
+              <p>まずはこの一品</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="炙りチーズタコス">
+            <div class="menu-body">
+              <h3>炙りチーズタコス</h3>
+              <div class="price">500円</div>
+              <p>最高に香ばしい</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="ミートミート炙りチーズ">
+            <div class="menu-body">
+              <h3>ミートミート炙りチーズ</h3>
+              <div class="price">650円</div>
+              <p>お肉が通常の二倍！</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="ナチョスマックス">
+            <div class="menu-body">
+              <h3>ナチョスマックス</h3>
+              <div class="price">1000円</div>
+              <p>ドリトスに、たっぷりのミートとチーズソースを</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="パクチートッピング">
+            <div class="menu-body">
+              <h3>パクチートッピング</h3>
+              <div class="price">50円</div>
+              <p>あったらラッキー！</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="ライムコーラ">
+            <div class="menu-body">
+              <h3>ライムコーラ</h3>
+              <div class="price">300円</div>
+              <p>爽快感max</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="バタピーコーラ">
+            <div class="menu-body">
+              <h3>バタピーコーラ</h3>
+              <div class="price">300円</div>
+              <p>背徳の味</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="メキシコビール">
+            <div class="menu-body">
+              <h3>メキシコビール</h3>
+              <div class="price">500円</div>
+              <p>タコスにはこれ</p>
+            </div>
+          </article>
+          <article class="menu-item">
+            <img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&amp;fit=crop&amp;w=900&amp;q=86" alt="テキーラ">
+            <div class="menu-body">
+              <h3>テキーラ</h3>
+              <div class="price">500円</div>
+              <p>メキシコを感じたいあなたへ</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section commitment" id="commitment">
+      <div class="container">
+        <p class="lead">good time tacos のこだわり</p>
+        <h2 class="section-title">こだわり</h2>
+        <div class="commit-grid">
+          <div class="commit-item">
+            <img src="https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?auto=format&amp;fit=crop&amp;w=700&amp;q=84" alt="特製ミート">
+            <div class="commit-copy"><span>特製ミート</span>ガッツリ濃いめの味付け<br>癖が強すぎない<br>みんな大好きな味です</div>
+          </div>
+          <div class="commit-item">
+            <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&amp;fit=crop&amp;w=700&amp;q=84" alt="炙りチーズ">
+            <div class="commit-copy"><span>炙りチーズ</span>香ばしさ抜群<br>濃いミートを包み込む</div>
+          </div>
+          <div class="commit-item">
+            <img src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&amp;fit=crop&amp;w=700&amp;q=84" alt="特製ソース">
+            <div class="commit-copy"><span>特製ソース</span>煮詰まったトマトの旨みが<br>全体を支えます</div>
+          </div>
+          <div class="commit-item">
+            <img src="https://images.unsplash.com/photo-1570461226513-e08b58a52c53?auto=format&amp;fit=crop&amp;w=700&amp;q=84" alt="手作りトルティーヤ">
+            <div class="commit-copy"><span>手作りトルティーヤ</span>もっちり香ばしく<br>一枚一枚焼き上げました</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container">
+        <h2>北18条から、タコスで夢の国へ。</h2>
+        <p>場所は北17東1丁目。Google Mapで開いて、あとは腹を空かせて来てください。</p>
+        <a class="button" href="https://maps.app.goo.gl/crzBUeg4DTF5qHeb7" target="_blank" rel="noopener">Google Mapを開く</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-cta" aria-label="固定来店導線">
+    <a class="button" href="https://maps.app.goo.gl/crzBUeg4DTF5qHeb7" target="_blank" rel="noopener">Google Mapを開く</a>
+  </div>
+
+  <footer class="footer">
+    <div class="container">good time tacos / 北17東1丁目 / 北18条駅徒歩5分</div>
+  </footer>
+</body>
+</html>
